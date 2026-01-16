@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasbih Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="content">
+        <h1>تطبيق عداد التسبيح</h1>
+
+        <div class="counter">
+            <label>Tasbih Counter</label>
+
+            <span id="currentvalue">0</span>
+
+            <div class="spiritual">
+                <label>Spiritual Values = </label>
+                <span id="sprit">0</span>
+            </div>
+
+            <div class="buttons">
+                <button id="minus" onclick="decrease()">-</button>
+                <button id="reset" onclick="resetCounter()">Reset</button>
+                <button id="plus" onclick="increase()">+</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 MD. Atick Israk</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
